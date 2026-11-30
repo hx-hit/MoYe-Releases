@@ -1,62 +1,62 @@
 {
   "schemaVersion": 2,
-  "version": "0.9.1",
-  "body": "- Windows 安装版新增“用 Moye 打开”文件右键菜单，覆盖已支持的 Markdown、源码和配置扩展名，以及 Makefile、Dockerfile、.env 等特殊文件名。\n- 在 Windows“打开方式”中登记受支持的文本类型，保留用户现有的默认程序；右键打开源码和脚本只进入编辑器，不执行代码。\n- 安装和更新会刷新菜单命令及图标，卸载只移除属于当前安装的菜单和候选项，保留其他软件的设置。\n- 修正打开命令中的路径引号，支持安装路径和文件名包含空格、中文等字符；兼容旧版本已选择 Moye 的 Markdown 文件关联。\n- Windows 11 的传统右键菜单可通过“显示更多选项”访问；便携版继续不自动修改系统菜单。\n- 新增真实安装、升级、右键调用与卸载回归，并纳入 Windows 发布门禁；为 Linux 构建的依赖下载设置超时和重试。\n- 改进 Windows 测试环境对缺失设置值的处理，增加独立安装验证流程，完成真实验证后统一发布。\n- 重复安装和卸载前核实共享注册信息，保留其他软件的“打开方式”候选项及自定义字段。\n\n### 下载与更新\n\n- **Moye-Setup**：Windows 安装版，支持应用内更新。\n- **Moye-Portable**：Windows 免安装版。\n- **linux-x64 / linux-arm64**：Debian/Ubuntu 安装包与需要系统 GTK/WebKit 的 tar.gz 程序包。\n- **macos-x64 / macos-arm64**：Intel 与 Apple Silicon 的 DMG。\n- Linux/macOS 可以在软件中检查并打开当前平台下载，使用系统安装器手动更新。\n- macOS 包未进行 Apple 开发者签名与公证，首次打开可能需要在系统隐私与安全性中允许。\n- 首次从 0.1.x / 0.2.x 迁移到轻量版，请先保存未保存的草稿，再手动安装 Setup 版本。\n- 更新来自公开的 MoYe-Releases 仓库，无需登录或配置访问令牌。旧版本首次切换请手动安装 0.5.1 或更新版本。\n- latest.yml / blockmap 用于更新校验，SHA256SUMS.txt 用于手动校验。\n",
+  "version": "0.9.2",
+  "body": "- Windows 和 Linux 的 Moye 已运行时，再打开文档会唤回原窗口，将文件放入同一窗口的标签页。Windows 的双击关联文件和“用 Moye 打开”共用这项行为。\n- 重复打开同一文件会切到已有标签，保留未保存的编辑。应用还在启动时收到的文件会在界面就绪后打开。\n- macOS 通过访达打开文件或从程序坞重新打开时，会将现有窗口带到前台。\n\n### 下载与更新\n\n- **Moye-Setup**：Windows 安装版，支持应用内更新。\n- **Moye-Portable**：Windows 免安装版。\n- **linux-x64 / linux-arm64**：Debian/Ubuntu 安装包与需要系统 GTK/WebKit 的 tar.gz 程序包。\n- **macos-x64 / macos-arm64**：Intel 与 Apple Silicon 的 DMG。\n- Linux/macOS 可以在软件中检查并打开当前平台下载，使用系统安装器手动更新。\n- macOS 包未进行 Apple 开发者签名与公证，首次打开可能需要在系统隐私与安全性中允许。\n- 首次从 0.1.x / 0.2.x 迁移到轻量版，请先保存未保存的草稿，再手动安装 Setup 版本。\n- 更新来自公开的 MoYe-Releases 仓库，无需登录或配置访问令牌。旧版本首次切换请手动安装 0.5.1 或更新版本。\n- latest.yml / blockmap 用于更新校验，SHA256SUMS.txt 用于手动校验。\n",
   "assets": [
     {
-      "name": "Moye-Setup-0.9.1-x64.exe",
-      "size": 3768198,
-      "sha256": "190c8340a1e07d5a46d33d0fe0d4828c8cab61470af78eef41388519f34c23cd"
+      "name": "Moye-Setup-0.9.2-x64.exe",
+      "size": 3780414,
+      "sha256": "a814ea723fec93a9dec7b1d68dacd55fb96918340cb43906591b2cf1fb091f1d"
     },
     {
-      "name": "Moye-Setup-0.9.1-x64.exe.blockmap",
-      "size": 4313,
-      "sha256": "b9fe2d35241a8eb7c0ff16ab1c41ce79855d31f3cb223471893fc536f6aa9a36"
+      "name": "Moye-Setup-0.9.2-x64.exe.blockmap",
+      "size": 4277,
+      "sha256": "eb728eac26ecf82b197c9c407470b2854086c291240afa4ce6e7f23f944d1ed3"
     },
     {
-      "name": "Moye-Portable-0.9.1-x64.exe",
-      "size": 3371443,
-      "sha256": "dc4e2cd0b66df839c6ad052e4b0c2af344a39a61c39b75155b3206e94002460b"
+      "name": "Moye-Portable-0.9.2-x64.exe",
+      "size": 3382935,
+      "sha256": "dd4c00d010bfa3ed94150967eebeba1077eb78eb1b3208cd2e2b7a531647045d"
     },
     {
-      "name": "Moye-0.9.1-linux-x64.deb",
-      "size": 4265860,
-      "sha256": "a9e6c87499c263fa5af05ddb6da4f149a8919c60526652ba5ea645a9add4f8a8"
+      "name": "Moye-0.9.2-linux-x64.deb",
+      "size": 4298360,
+      "sha256": "5c6a84df0d39d3acc7815f6ac3501c89c9428558b9c6c38134c11f3d6286c032"
     },
     {
-      "name": "Moye-0.9.1-linux-x64.tar.gz",
-      "size": 4152004,
-      "sha256": "e05403504454c8b3bb8214794eab26d1470e678348c9bb4c8fd1274af0d4f1fa"
+      "name": "Moye-0.9.2-linux-x64.tar.gz",
+      "size": 4182706,
+      "sha256": "5143a3fa09373ca51801307339997891dc77baab0a8b2b3d77d7fa1e257b0c85"
     },
     {
-      "name": "Moye-0.9.1-macos-x64.dmg",
-      "size": 4145553,
-      "sha256": "9bcd3ad1ea8f7ae66249ea2df626928838f84b25d156f2bf35fe012597e6f68b"
+      "name": "Moye-0.9.2-macos-x64.dmg",
+      "size": 4167482,
+      "sha256": "3247c739d50c4b220c9c5e3f1f9c85ce9ffb28ea5afc9a25e0e2a2e0197265b3"
     },
     {
-      "name": "Moye-0.9.1-linux-arm64.deb",
-      "size": 4116004,
-      "sha256": "685fd3afb10d1508a5e4f716ac6b95c1b02fae6c496f66b58c822b2a7ae6a326"
+      "name": "Moye-0.9.2-linux-arm64.deb",
+      "size": 4153330,
+      "sha256": "3075c25077a92ccb1465feb8b598b4b427eeea3d2ec57656b33dae635aaf4563"
     },
     {
-      "name": "Moye-0.9.1-linux-arm64.tar.gz",
-      "size": 3975607,
-      "sha256": "3d2e3a263a8a5510add6d3c89a1bbd5922abb54e69b481fb83107162c4b733db"
+      "name": "Moye-0.9.2-linux-arm64.tar.gz",
+      "size": 4011495,
+      "sha256": "86788f6df1a05874ce2816efb35e44d43da10a0afc90a30e25a9ac79d45a3e69"
     },
     {
-      "name": "Moye-0.9.1-macos-arm64.dmg",
-      "size": 3945190,
-      "sha256": "02d34322297bb7e31e8e6ac9475c32b752ae052030db891ef23c23ed7dd12a6a"
+      "name": "Moye-0.9.2-macos-arm64.dmg",
+      "size": 3972906,
+      "sha256": "5650eb3615f13dcc97570462ab1b0249de42585d8118439798cb7cf205a9f32e"
     },
     {
       "name": "SHA256SUMS.txt",
       "size": 920,
-      "sha256": "e10c79735734d6e20ddeebf44154587a33ff416e3b0d33266dcd589c175f1ab5"
+      "sha256": "a684b551500e37ab0c5c92dd542ada305174b04d1a15a6d678e2e3bfade56687"
     },
     {
       "name": "latest.yml",
       "size": 343,
-      "sha256": "7afe7a653e4eb5bf9a9213a889dcfa39ea4b4f828ddb5b7d963042d9a886df96"
+      "sha256": "c01e8d18fe8763a07a88c50458373b807e905ac1b91fa88d9e1730d02151f871"
     }
   ]
 }
