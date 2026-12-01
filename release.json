@@ -1,62 +1,62 @@
 {
   "schemaVersion": 2,
-  "version": "0.9.3",
-  "body": "- 「偏好设置 → 界面语言」新增简体中文、English 和跟随系统。默认使用简体中文，切换立即生效，重启后保留选择。\n- 主菜单、编辑器、查找替换、草稿恢复、冲突对比和更新提示都支持中英文。切换语言时保留当前文档、未保存的编辑和撤销记录。\n- New interface languages: Simplified Chinese, English, and Follow system. Change languages in Preferences → Interface language. Open files, unsaved edits, and undo history are kept when you switch.\n\n### 下载与更新\n\n- **Moye-Setup**：Windows 安装版，支持应用内更新。\n- **Moye-Portable**：Windows 免安装版。\n- **linux-x64 / linux-arm64**：Debian/Ubuntu 安装包与需要系统 GTK/WebKit 的 tar.gz 程序包。\n- **macos-x64 / macos-arm64**：Intel 与 Apple Silicon 的 DMG。\n- Linux/macOS 可以在软件中检查并打开当前平台下载，使用系统安装器手动更新。\n- macOS 包未进行 Apple 开发者签名与公证，首次打开可能需要在系统隐私与安全性中允许。\n- 首次从 0.1.x / 0.2.x 迁移到轻量版，请先保存未保存的草稿，再手动安装 Setup 版本。\n- 更新来自公开的 MoYe-Releases 仓库，无需登录或配置访问令牌。旧版本首次切换请手动安装 0.5.1 或更新版本。\n- latest.yml / blockmap 用于更新校验，SHA256SUMS.txt 用于手动校验。\n",
+  "version": "0.9.4",
+  "body": "- 重新载入文件时保留读盘期间的新编辑。连续的外部文件检查按顺序处理，避免旧结果覆盖新变化。\n- 另存为自动补全 `.md` 时只会创建新文件，保护同名文档。保存对话框会分别填入原目录和文件名。\n- 恢复含扩展语法的 Markdown 草稿时默认进入源码模式。源码删除全部换行再切换标签，仍会沿用原来的 CRLF。\n- Unix 平台会拒绝可能阻塞文件打开的命名管道。HTML 导出在嵌入图片后执行 50 MB 上限。\n- Linux 从新版本的发布页选择 `.deb` 或 `.tar.gz`。Linux 和 macOS 打包按完整版本号和架构选取安装包。\n\n### English\n\n- Protect edits made during reload, run disk checks in order, and prevent Save As from overwriting an existing file when adding `.md`.\n- Restore Markdown drafts with extended syntax in source mode and preserve CRLF when switching tabs after deleting all line breaks.\n- Reject named pipes on Unix and enforce the HTML export size limit after embedding images.\n- Choose a `.deb` or `.tar.gz` on the Linux release page. Packaging selects the exact version and architecture on Linux and macOS.\n\n### 下载与更新\n\n- **Moye-Setup**：Windows 安装版，支持应用内更新。\n- **Moye-Portable**：Windows 免安装版。\n- **linux-x64 / linux-arm64**：Debian/Ubuntu 安装包与需要系统 GTK/WebKit 的 tar.gz 程序包。\n- **macos-x64 / macos-arm64**：Intel 与 Apple Silicon 的 DMG。\n- Linux 可在软件内打开新版本的下载页面，选择对应架构的 .deb 或 .tar.gz 后手动更新。macOS 可打开对应的 DMG 下载链接，下载后手动安装。\n- macOS 包未进行 Apple 开发者签名与公证，首次打开可能需要在系统隐私与安全性中允许。\n- 首次从 0.1.x / 0.2.x 迁移到轻量版，请先保存未保存的草稿，再手动安装 Setup 版本。\n- 更新来自公开的 MoYe-Releases 仓库，无需登录或配置访问令牌。旧版本首次切换请手动安装 0.5.1 或更新版本。\n- latest.yml / blockmap 用于更新校验，SHA256SUMS.txt 用于手动校验。\n",
   "assets": [
     {
-      "name": "Moye-Setup-0.9.3-x64.exe",
-      "size": 3791825,
-      "sha256": "e9c62abbd4ef69e180bb035b314884f5cde69142ebc0451f63ebaa7f0887cdbe"
+      "name": "Moye-Setup-0.9.4-x64.exe",
+      "size": 3794386,
+      "sha256": "87c40545b3666edc59fdafc0dc3d572ffb98b6b2ff19f08fb3f2e6a3b5cb169c"
     },
     {
-      "name": "Moye-Setup-0.9.3-x64.exe.blockmap",
-      "size": 4204,
-      "sha256": "c608cd60b390a6347c7f8f3df3cef2a7662cc911f5a761ba29d41abfc26e63ec"
+      "name": "Moye-Setup-0.9.4-x64.exe.blockmap",
+      "size": 4125,
+      "sha256": "1cb71f3b7824643fdbab8f1b4a45adca329b2210e1802f292c00e247886c8eb3"
     },
     {
-      "name": "Moye-Portable-0.9.3-x64.exe",
-      "size": 3394599,
-      "sha256": "376985ab1c43d5fa1c80b7ec79516209bd5215f92a221bfe6bc0cd7e96e10069"
+      "name": "Moye-Portable-0.9.4-x64.exe",
+      "size": 3398269,
+      "sha256": "47a71214f477959e5e4ec51b13b1316a018a0b97a03573bec2ffad202382662b"
     },
     {
-      "name": "Moye-0.9.3-linux-x64.deb",
-      "size": 4312646,
-      "sha256": "cdead21e210317c6e46b7b19c0975a85f6b6e89a474aed272343bf7175063c45"
+      "name": "Moye-0.9.4-linux-x64.deb",
+      "size": 4314592,
+      "sha256": "ce1134bf3f4795bf84e43b3f80ff100f684fc536a11b571316227d15f0197f5a"
     },
     {
-      "name": "Moye-0.9.3-linux-x64.tar.gz",
-      "size": 4198060,
-      "sha256": "58f3840075cfaeae16a1cff0d3e252fdcb4dc32746d9b2ac9f1520d232926d30"
+      "name": "Moye-0.9.4-linux-x64.tar.gz",
+      "size": 4199719,
+      "sha256": "576ecf83572bb57e2051cd11ed244d837decc239ed7802dbd27dc83ae1864fec"
     },
     {
-      "name": "Moye-0.9.3-macos-x64.dmg",
-      "size": 4179211,
-      "sha256": "7985699757d4d5aec39c1a060f82b0cc97d392a706ed5d462718ffb846e67ffe"
+      "name": "Moye-0.9.4-macos-x64.dmg",
+      "size": 4181332,
+      "sha256": "17da39d12e2b0505bc139642d52e4b3ea9d1c04836c9ef0b0e81030d42bd1906"
     },
     {
-      "name": "Moye-0.9.3-linux-arm64.deb",
-      "size": 4168086,
-      "sha256": "a8f2f30fb275923c9b5105dbdd16056dd79517dcecf9ba3bbef6079612315b71"
+      "name": "Moye-0.9.4-linux-arm64.deb",
+      "size": 4169414,
+      "sha256": "db11d81c88d595028c2f4e5f6688988a1a1900ab4079461fbd26252cc484dc38"
     },
     {
-      "name": "Moye-0.9.3-linux-arm64.tar.gz",
-      "size": 4025322,
-      "sha256": "7caac6b7b1b7cafb6942669f38a657f972f3018e305de7d5731b1c10182cc62f"
+      "name": "Moye-0.9.4-linux-arm64.tar.gz",
+      "size": 4028503,
+      "sha256": "4926a9bff6da855dd958c59182e74f6d7a552e89b0b41abdfebd497c1b5ca48d"
     },
     {
-      "name": "Moye-0.9.3-macos-arm64.dmg",
-      "size": 3987061,
-      "sha256": "c7c5d17aae9261576690752406ca2418fc9d238ab8e141a5a7e00d4a978424e9"
+      "name": "Moye-0.9.4-macos-arm64.dmg",
+      "size": 3990483,
+      "sha256": "2140a6571d2ef28513112740540249ec6c4e5befff430e2b4e00f172a2d43444"
     },
     {
       "name": "SHA256SUMS.txt",
       "size": 920,
-      "sha256": "ee82e59db2c1b453e48771c28ea31c205a53b2a9a77ec5578c3171339c1ad069"
+      "sha256": "5bebc4dab2ac5b913f2bee0485f045a18289e12086553f2a9a19678b3d7591c1"
     },
     {
       "name": "latest.yml",
       "size": 343,
-      "sha256": "d1f7f8409ac9a0fb779b0cd57497c224a0f6cd362d515902ac88472f59f5b4c6"
+      "sha256": "821f12f5b6972671fd11d452e620ae68c1e40290f6e408189622d61db1720ee1"
     }
   ]
 }
